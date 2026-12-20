@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kanilabs/pyroj/main/docs/images/brand/logo-256.png" width="128" height="128" alt="pyroj logo">
+</p>
+
 # pyroj (Kurdish Calendar)
+
+![pyroj: the Kurdish calendar in Python](https://raw.githubusercontent.com/kanilabs/pyroj/main/docs/images/brand/social-preview.png)
 
 **pyroj** is the definitive Python library for the Kurdish **solar** calendar. It allows for highly accurate date conversions to and from **Gregorian**, **Persian (Jalali)**, and **Tabular Islamic** dates. 
 
@@ -9,7 +15,7 @@ Built exclusively under the Python standard library, it inherits natively from P
 - **Supported year range**: `1..9999` (aligned with Python `datetime.date`)
 
 > **[Research Reference & Calculation Details]**  
-> For academics, developers, and researchers seeking the complete historical methodology, epoch derivations, and algorithmic calculations used to yield accurate Kurdish dates, please refer to the detailed [Kurdish Date Calculation Research](docs/CALCULATION_METHODS.md).
+> For academics, developers, and researchers seeking the complete historical methodology, epoch derivations, and algorithmic calculations used to yield accurate Kurdish dates, please refer to the detailed [Kurdish Date Calculation Research](https://github.com/kanilabs/pyroj/blob/main/docs/CALCULATION_METHODS.md).
 
 ## Quick Start
 
@@ -21,11 +27,14 @@ uv pip install pyroj
 pip install pyroj
 ```
 
+![A pyroj session: converting 17 December 2026 to the Kurdish, Persian and Islamic calendars](https://raw.githubusercontent.com/kanilabs/pyroj/main/docs/images/terminal/quick-start.png)
+
 ## Documentation Index
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Calculation Methods](docs/CALCULATION_METHODS.md)
-- [Locale Reference (full tables and mappings)](docs/LOCALES.md)
+- [Architecture](https://github.com/kanilabs/pyroj/blob/main/docs/ARCHITECTURE.md)
+- [Calculation Methods](https://github.com/kanilabs/pyroj/blob/main/docs/CALCULATION_METHODS.md)
+- [Locale Reference (full tables and mappings)](https://github.com/kanilabs/pyroj/blob/main/docs/LOCALES.md)
+- [Images: logo, screenshots and ads](https://github.com/kanilabs/pyroj/blob/main/docs/images/README.md)
 
 ### Basic Creation and Conversions
 ```python
@@ -76,6 +85,8 @@ print(kdt_shuffled) # Output: 2726-01-02 03:30:00
 ```
 
 ## Beautiful Native Formatting (`strftime`)
+
+![Formatting one date in English and Sorani, and in all four calendars](https://raw.githubusercontent.com/kanilabs/pyroj/main/docs/images/terminal/formats.png)
 
 Formatting strings out of the box matches Python's `%` standard exactly. Furthermore, `pyroj` natively maps out month and weekday translations depending on your selected locale.
 
@@ -134,7 +145,7 @@ For months that have multiple accepted names in a dialect table, `pyroj` preserv
 
 For full per-dialect markdown tables (canonical names, aliases, month variants, and examples), see:
 
-- [Locale Reference](docs/LOCALES.md)
+- [Locale Reference](https://github.com/kanilabs/pyroj/blob/main/docs/LOCALES.md)
 
 ### Sorani and Kurmanci (Detailed Formatting)
 
