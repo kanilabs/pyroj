@@ -11,9 +11,9 @@
   "foot": "Part of <b>Roj</b> · github.com/kanilabs/pyroj",
   "hero_session": "quick-start",
   "sessions": [
-    {"id": "quick-start", "title": "python3 — pyroj",
+    {"id": "quick-start", "title": "python3 · pyroj",
      "commands": [{"run": ["python3", "scripts/marketing/session.py", "quick-start"]}]},
-    {"id": "formats", "title": "python3 — pyroj",
+    {"id": "formats", "title": "python3 · pyroj",
      "commands": [{"run": ["python3", "scripts/marketing/session.py", "formats"]}]}
   ]
 }
