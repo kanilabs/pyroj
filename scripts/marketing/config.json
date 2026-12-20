@@ -1,0 +1,19 @@
+{
+  "name": "pyroj",
+  "title": "pyroj",
+  "alt": "Python",
+  "logo": "docs/images/brand/logo-512.png",
+  "logo_dir": "docs/images/brand",
+  "tagline": "The Kurdish calendar, <em>in Python.</em>",
+  "sub": "Kurdish solar dates with Gregorian, Persian and Islamic conversions. Standard library only.",
+  "chips": ["Kurdish", "Gregorian", "Persian", "Islamic"],
+  "install": "pip install pyroj",
+  "foot": "Part of <b>Roj</b> · github.com/kanilabs/pyroj",
+  "hero_session": "quick-start",
+  "sessions": [
+    {"id": "quick-start", "title": "python3 — pyroj",
+     "commands": [{"run": ["python3", "scripts/marketing/session.py", "quick-start"]}]},
+    {"id": "formats", "title": "python3 — pyroj",
+     "commands": [{"run": ["python3", "scripts/marketing/session.py", "formats"]}]}
+  ]
+}

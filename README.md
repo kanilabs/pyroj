@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="docs/images/brand/logo-256.png" width="128" height="128" alt="pyroj logo">
+</p>
+
 # pyroj (Kurdish Calendar)
+
+![pyroj: the Kurdish calendar in Python](docs/images/brand/social-preview.png)
 
 **pyroj** is the definitive Python library for the Kurdish **solar** calendar. It allows for highly accurate date conversions to and from **Gregorian**, **Persian (Jalali)**, and **Tabular Islamic** dates. 
 
@@ -21,11 +27,14 @@ uv pip install pyroj
 pip install pyroj
 ```
 
+![A pyroj session: converting 17 December 2026 to the Kurdish, Persian and Islamic calendars](docs/images/terminal/quick-start.png)
+
 ## Documentation Index
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Calculation Methods](docs/CALCULATION_METHODS.md)
 - [Locale Reference (full tables and mappings)](docs/LOCALES.md)
+- [Images: logo, screenshots and ads](docs/images/README.md)
 
 ### Basic Creation and Conversions
 ```python
@@ -76,6 +85,8 @@ print(kdt_shuffled) # Output: 2726-01-02 03:30:00
 ```
 
 ## Beautiful Native Formatting (`strftime`)
+
+![Formatting one date in English and Sorani, and in all four calendars](docs/images/terminal/formats.png)
 
 Formatting strings out of the box matches Python's `%` standard exactly. Furthermore, `pyroj` natively maps out month and weekday translations depending on your selected locale.
 
