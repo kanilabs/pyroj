@@ -44,7 +44,7 @@ SESSIONS = {
 
 def main() -> None:
     name = sys.argv[1] if len(sys.argv) > 1 else "quick-start"
-    env: dict = {}
+    env: dict[str, object] = {}
     if name != "quick-start":  # later sessions continue from the first one
         exec(
             "from datetime import date\nfrom pyroj import KurdishDate\n"
