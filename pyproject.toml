@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyroj"
-version = "1.3.2"
+version = "1.3.3"
 description = "Kurdish solar calendar and conversions (Gregorian, Persian/Jalali, tabular Islamic) using the Python standard library only."
 readme = "README.md"
 license = "AGPL-3.0-only"
 requires-python = ">=3.10"
 authors = [{ name = "Dolan Hêriş" }]
 keywords = [
-    "kurdish", "kurdistan", "kurdish-calendar", 
+    "kurdish", "kurdistan", "kurdish-calendar",
     "sorani", "kurmanji", "datetime", "date", "time", 
     "calendar", "jalali", "persian", "islamic", 
     "hijri", "gregorian", "roj", "rojjmer"
@@ -19,6 +19,7 @@ keywords = [
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
@@ -27,6 +28,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Software Development :: Internationalization",
     "Topic :: Software Development :: Localization",
+    "Typing :: Typed",
 ]
 
 [project.optional-dependencies]
@@ -38,6 +40,11 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/kanilabs/pyroj"
+Documentation = "https://github.com/kanilabs/pyroj/tree/main/docs"
+Repository = "https://github.com/kanilabs/pyroj"
+Issues = "https://github.com/kanilabs/pyroj/issues"
+Releases = "https://github.com/kanilabs/pyroj/releases"
+"Kani Labs" = "https://kanilabs.github.io"
 
 [tool.setuptools.packages.find]
 where = ["."]
